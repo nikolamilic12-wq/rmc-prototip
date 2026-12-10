@@ -90,9 +90,8 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);border-t
 .ph p{font-size:19px;color:#fbe9eb;max-width:32em;margin:16px 0 0}
 .crumb{font-size:14px;margin-bottom:14px;color:#f3d3d7}
 .crumb a{color:#fff}
-.ph .art{margin:0;justify-self:end;width:min(100%,340px)}
-.ph .art img{display:block;width:100%;height:auto}
-.ph .art figcaption{font-size:13px;color:#f3d3d7;margin-top:6px;text-align:center}
+.ph .art{justify-self:end;width:min(100%,180px)}
+.ph .art svg{display:block;width:100%;height:auto}
 
 /* sadržaj unutarnjih stranica */
 .subnav{position:sticky;top:110px;display:grid;gap:2px;border-left:2px solid var(--line)}
