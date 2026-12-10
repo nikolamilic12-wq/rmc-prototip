@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karijere – RMC</title>
+<meta name="description" content="Otvorena radna mjesta i studentska praksa u RMC-u.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Preskoči na sadržaj</a>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="index.html"><img src="img/rmc-logo.svg" alt="RMC – Ruđer Medikol Ciklotron d.o.o., početna" width="140" height="49"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span>Izbornik</button>
+    <nav id="nav" aria-label="Glavni izbornik">
+      <a href="index.html">Početna</a>
+      <a href="o-nama.html">O nama</a>
+      <a href="proizvodnja-i-kvaliteta.html">Proizvodnja i kvaliteta</a>
+      <a href="fdg-rmc.html">FDG-RMC</a>
+      <a href="novosti.html">Novosti</a>
+      <a href="karijere.html" aria-current="page">Karijere</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="lang"><a href="#" aria-current="true" lang="hr">HR</a><a href="#" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="ph" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <div class="crumb"><a href="index.html">Početna</a> / Karijere</div>
+        <h1 id="h1">Karijere</h1>
+        <p>Tražimo ljude koji vole precizan rad u maloj ekipi, na spoju kemije, farmacije i fizike.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap side">
+      <div>
+        <h2>Rad u RMC-u</h2>
+        <p style="margin-top:16px">Otvorena radna mjesta objavljujemo ovdje i na portalu HZZ-a. Otvorenu prijavu možete poslati na <a href="mailto:posao@rmc.hr">posao@rmc.hr</a>.</p>
+        <p class="sample">Adresa za prijave je primjer.</p>
+      </div>
+      <div style="display:grid;gap:20px">
+        <article class="job">
+          <h3>Magistar/magistra farmacije u kontroli kvalitete</h3>
+          <p class="meta">Zagreb · puno radno vrijeme · prijave do 31. siječnja 2027.</p>
+          <ul><li>analize serija prema propisanim metodama</li><li>vođenje dokumentacije prema GMP-u</li><li>rad u smjenama prema rasporedu proizvodnje</li></ul>
+          <a class="btn r" href="#">Prijavi se</a>
+        </article>
+        <article class="job">
+          <h3>Studentska praksa iz radiokemije</h3>
+          <p class="meta">dva tjedna · studenti kemije i farmacije · prijave do 15. siječnja 2027.</p>
+          <a class="btn l" href="#">Više o praksi</a>
+        </article>
+        <p class="sample">Primjer oglasa.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <div>
+      <p>Ruđer Medikol Ciklotron d.o.o.<br>Bijenička cesta 54, 10000 Zagreb<br>Društvo u grupi Medikol.</p>
+    </div>
+    <div><h4>Tvrtka</h4><ul><li><a href="o-nama.html">O nama</a></li><li><a href="proizvodnja-i-kvaliteta.html">Proizvodnja i kvaliteta</a></li><li><a href="karijere.html">Karijere</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div><h4>Lijek</h4><ul><li><a href="fdg-rmc.html">FDG-RMC</a></li><li><a href="fdg-rmc.html#nuspojave">Prijava nuspojave ili neispravnosti</a></li></ul></div>
+    <div><h4>Pravno</h4><ul><li><a href="#">Impresum</a></li><li><a href="#">Privatnost</a></li><li><a href="https://www.medikol.hr/">Medikol</a></li><li><a href="https://www.irb.hr/">Institut Ruđer Bošković</a></li></ul></div>
+  </div>
+  <div class="wrap fb">
+    <span>© 2026. Ruđer Medikol Ciklotron d.o.o.</span>
+    <span>Zadnje ažuriranje: <time datetime="2026-12-05">5. prosinca 2026.</time></span>
+  </div>
+</footer>
+<script>
+{
+  const b=document.querySelector('.menu'),h=document.querySelector('header');
+  if(b)b.addEventListener('click',()=>{const o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+}
+</script>
+</body>
+</html>

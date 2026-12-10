@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-labelledby="t">
+<title id="t">Shematski prikaz vruće komore s modulom za sintezu, manipulatorima i bočicom</title>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dovod izotopa iz ciklotrona -->
+  <path d="M0,58 C30,58 40,100 70,100 H96" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <!-- kućište komore -->
+  <rect x="40" y="30" width="340" height="340" rx="6" stroke-width="2" stroke-opacity=".9"/>
+  <path d="M40,82 H380" stroke-opacity=".5" stroke-width="1.2"/>
+  <path d="M300,48 h50 M300,56 h50 M300,64 h50" stroke-opacity=".45" stroke-width="1.2"/>
+  <!-- olovno staklo -->
+  <rect x="88" y="106" width="244" height="160" rx="3" fill="#fff" fill-opacity=".08" stroke-opacity=".7" stroke-width="1.4"/>
+  <path d="M100,118 L130,118 M100,118 L100,140" stroke-opacity=".4" stroke-width="1.2"/>
+  <!-- modul za sintezu -->
+  <rect x="112" y="136" width="112" height="100" rx="3" fill="#fff" fill-opacity=".12" stroke-width="1.5"/>
+  <path d="M96,100 H168 V136" stroke-width="1.5"/>
+  <path d="M190,160 C240,160 236,206 262,206" stroke-width="1.5"/>
+  <!-- reakcijska posuda -->
+  <path d="M152,196 v18 a16,10 0 0 0 32,0 v-18" stroke-width="1.5"/>
+  <!-- bočica -->
+  <path d="M262,186 h28 v8 h-4 v40 a4,4 0 0 1 -4,4 h-12 a4,4 0 0 1 -4,-4 v-40 h-4 z" fill="#fff" fill-opacity=".18" stroke-width="1.5"/>
+  <path d="M270,214 h12" stroke-opacity=".7" stroke-width="1.2"/>
+  <!-- manipulatori -->
+  <circle cx="150" cy="316" r="24" stroke-width="1.5" stroke-opacity=".85"/>
+  <circle cx="150" cy="316" r="12" fill="#fff" fill-opacity=".12" stroke-width="1.2"/>
+  <circle cx="270" cy="316" r="24" stroke-width="1.5" stroke-opacity=".85"/>
+  <circle cx="270" cy="316" r="12" fill="#fff" fill-opacity=".12" stroke-width="1.2"/>
+  <path d="M40,370 v20 M380,370 v20 M30,390 h360" stroke-opacity=".6" stroke-width="1.4"/>
+</g>
+<g fill="#fff">
+  <circle cx="134" cy="156" r="6"/><circle cx="156" cy="156" r="6" fill-opacity=".55"/><circle cx="178" cy="156" r="6"/>
+  <circle cx="134" cy="178" r="6" fill-opacity=".55"/><circle cx="156" cy="178" r="6"/><circle cx="178" cy="178" r="6" fill-opacity=".55"/>
+  <circle cx="64" cy="56" r="4"/><circle cx="80" cy="56" r="4" fill-opacity=".5"/>
+</g>
+<circle cx="0" cy="58" r="5" fill="#d4d6d8" stroke="#fff" stroke-width="1.5"/>
+</svg>

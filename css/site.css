@@ -1,0 +1,210 @@
+/* RMC koncept C – zajednički stil za sve stranice
+   VOICE   Sigurna, kratka, institucionalna. Proizvođač, ne reklama.
+   IDEA    Tvornički plakat: jako crveno polje kao na logotipu; bez dekorativnih linija.
+   PICTURE Naslovnica: primjer fotografije bočica u uzorkivaču (CC BY, do RMC snimanja); Kontakt: pogled na Zagreb u crvenom zaglavlju, kao na naslovnici. Unutarnje stranice: crveno zaglavlje, crtež ciklotrona (O nama) i vruće komore (Proizvodnja).
+   COLOUR  Crvena #b5162a vodi u punim poljima; tamnocrvena #7b1320 za naglaske; plava #18719a samo za poveznice i fokus.
+   TYPE    Archivo (široki rez, kao slova RMC) za naslove, Source Sans 3 za tekst. Zaglavlje iz koncepta B (tanka crvena linija na vrhu). */
+:root{color-scheme:light;--red:#b5162a;--red-d:#7b1320;--blue:#18719a;--ink:#1d1a1b;--mut:#5d5759;--line:#e4dfdf;--soft:#f6f3f2;--w:1240px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,3.9vw,52px);font-weight:800}
+h2{font-size:clamp(26px,2.8vw,36px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:105%;line-height:1.2}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 max(4vw,16px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:#fff;padding:8px 12px;z-index:9}
+.sample{font-size:13px;color:var(--mut)}
+.band{padding-block:clamp(48px,6vw,88px)}
+.soft{background:var(--soft)}
+.lead{font-size:20px;line-height:1.5}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.side{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);align-items:start}
+.prose{max-width:44em}
+.prose h2{margin:0 0 16px}
+.prose h3{margin:28px 0 8px}
+
+/* zaglavlje (iz koncepta B) */
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);border-top:4px solid var(--red);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:24px;min-height:80px}
+.hd img{width:140px;height:auto;display:block}
+.logo{display:block;padding:4px 0}
+.menu{display:none}
+.hd nav{margin-left:auto;display:flex;gap:2px}
+.hd nav a{flex:none;color:var(--ink);text-decoration:none;font-size:16px;font-weight:600;padding:10px 9px;white-space:nowrap}
+.hd nav a:hover{color:var(--red)}
+.hd nav a[aria-current]{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
+.lang{font-size:14px;margin-left:10px;display:flex}
+.lang a{padding:12px 8px;color:var(--mut);text-decoration:none}.lang a[aria-current]{color:var(--ink);font-weight:600}
+
+/* gumbi */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:600;text-decoration:none;border-radius:2px}
+.btn.w{background:#fff;color:var(--red)}.btn.w:hover{background:#fbe9eb}
+.btn.o{color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.o:hover{background:var(--red-d)}
+.btn.r{background:var(--red);color:#fff}.btn.r:hover{background:var(--red-d)}
+.btn.l{color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}.btn.l:hover{background:#fbe9eb}
+.red .btn:focus-visible,.hero .btn:focus-visible{outline-color:#fff}
+
+/* naslovnica: hero iz koncepta A */
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .txt{padding:clamp(40px,6vw,88px) max(4vw,16px) clamp(40px,5vw,72px) max(calc((100vw - var(--w))/2 + 4vw),16px);display:flex;flex-direction:column;justify-content:center;gap:22px;position:relative;z-index:2}
+.hero p{font-size:19px;max-width:30em;margin:0;color:#fbe9eb}
+.hero figure{margin:0;position:relative;min-height:440px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;right:12px;bottom:12px;background:rgba(29,26,27,.78);color:#fff;font-size:13px;padding:4px 10px}
+.hero figcaption a{color:#fff}
+.hero.sub figure{min-height:360px}
+.hero.sub .txt{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px);gap:0}
+.hero.sub p{margin-top:16px}
+
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fact{padding:32px 24px 30px 0;border-right:1px solid var(--line);margin-right:24px}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;font-size:clamp(34px,4vw,48px);color:var(--red);line-height:1}
+.fact span{display:block;margin-top:8px;color:var(--mut);font-size:16px}
+
+/* naslovnica: poveznice na stranice */
+.go{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.go a{display:flex;flex-direction:column;gap:10px;padding:26px 24px 30px 0;margin-right:24px;border-right:1px solid var(--line);color:var(--ink);text-decoration:none}
+.go a:last-child{border-right:0;margin-right:0}
+.go h3{font-size:24px;font-stretch:112%;font-weight:800}
+.go p{margin:0;color:var(--mut);font-size:16px}
+.go span{margin-top:auto;color:var(--red);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.go a:hover h3{color:var(--red)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+
+/* crvena traka s kontaktom */
+.red{background:var(--red);color:#fff}
+.red a{color:#fff}
+.strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.strip p{margin:0;font-size:20px}
+
+/* unutarnje stranice: crveno zaglavlje */
+.ph{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.ph .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:center;padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px)}
+.ph p{font-size:19px;color:#fbe9eb;max-width:32em;margin:16px 0 0}
+.crumb{font-size:14px;margin-bottom:14px;color:#f3d3d7}
+.crumb a{color:#fff}
+.ph .art{margin:0;justify-self:end;width:min(100%,340px)}
+.ph .art img{display:block;width:100%;height:auto}
+.ph .art figcaption{font-size:13px;color:#f3d3d7;margin-top:6px;text-align:center}
+
+/* sadržaj unutarnjih stranica */
+.subnav{position:sticky;top:110px;display:grid;gap:2px;border-left:2px solid var(--line)}
+.subnav a{color:var(--ink);text-decoration:none;padding:8px 0 8px 16px;margin-left:-2px;border-left:2px solid transparent}
+.subnav a:hover{color:var(--red);border-left-color:var(--red)}
+.block{padding:0 0 40px;margin-bottom:40px;border-bottom:1px solid var(--line)}
+.block:last-child{border:0;margin:0}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 24px;margin:20px 0 0;border-top:1px solid var(--line)}
+.kv dt,.kv dd{padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.kv dt{color:var(--mut);font-size:16px}
+.founders{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.founders li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.founders span{color:var(--mut);font-size:15px}
+.slot{display:grid;place-items:center;text-align:center;padding:20px;aspect-ratio:3/2;font-size:15px;color:var(--mut);border:1px dashed #c9b9bb;background:repeating-linear-gradient(135deg,#fff 0 10px,#faf5f5 10px 20px)}
+.slot b{display:block;color:var(--ink);font-weight:600}
+.note{border-left:4px solid var(--red);background:var(--soft);padding:18px 22px;margin:24px 0}
+.note p:last-child{margin:0}
+
+/* FDG-RMC naljepnica */
+.label{border:2px solid var(--ink);display:grid;grid-template-columns:auto minmax(0,1fr);background:#fff}
+.label .stripe{width:28px;background:var(--red)}
+.label .in{padding:28px 32px}
+.label h2{font-size:34px;font-stretch:115%}
+.label dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:18px 0;font-size:16px}
+.label dt{color:var(--mut)}.label dd{margin:0}
+.rx{display:inline-block;font-size:14px;font-weight:600;border:1px solid var(--ink);padding:2px 10px;margin-bottom:16px}
+
+/* novosti */
+.news{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.news li{border-top:2px solid var(--ink);padding-top:16px}
+.news time{font-size:14px;color:var(--mut);display:block;margin-bottom:6px}
+.news a{color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.35}
+.news a:hover{color:var(--red);text-decoration:underline}
+.news p{font-size:16px;color:var(--mut);margin:8px 0 0}
+.nlist{list-style:none;margin:0;padding:0}
+.nlist li{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.nlist time{color:var(--mut);font-size:15px;padding-top:4px}
+.nlist h2{font-size:24px;font-stretch:108%;margin-bottom:8px}
+.nlist h2 a{color:var(--ink);text-decoration:none}.nlist h2 a:hover{color:var(--red);text-decoration:underline}
+.nlist p{margin:0;color:var(--mut)}
+
+/* karijere */
+.job{background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);padding:26px 30px}
+.job h3{margin-bottom:6px}
+.job .meta{color:var(--mut);font-size:15px;margin-bottom:14px}
+.job ul{margin:0 0 16px;padding-left:20px}
+
+/* kontakt */
+address{font-style:normal;font-size:18px;line-height:1.7}
+.map{margin-top:24px;aspect-ratio:4/3;border:1px solid var(--line);background:linear-gradient(#eee 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#eee 1px,#fafafa 1px) 0 0/28px 28px;display:grid;place-items:center;font-size:14px;color:var(--mut);text-align:center;padding:16px}
+form{display:grid;gap:16px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input,textarea,select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #bdb5b5;border-radius:2px;background:#fff;color:var(--ink)}
+textarea{min-height:150px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px}
+.chk label{font-weight:400;margin:0}
+button{font:inherit;font-weight:600;min-height:48px;padding:0 26px;border:0;border-radius:2px;background:var(--red);color:#fff;cursor:pointer;justify-self:start}
+button:hover{background:var(--red-d)}
+.msg{font-size:15px;color:var(--blue);min-height:1.5em;margin:0}
+
+/* podnožje */
+footer{background:#1d1a1b;color:#d9d2d2;font-size:15px}
+footer a{color:#fff}
+.ft{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:32px;padding-block:56px 40px}
+.ft h4{font-size:15px;color:#fff;margin:0 0 10px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fb{border-top:1px solid #3a3435;padding-block:18px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:#b3aaaa}
+
+@media(max-width:1100px){.hd nav a{padding:10px 6px;font-size:15px}.hd img{width:118px}.go{grid-template-columns:repeat(2,minmax(0,1fr))}.go a:nth-child(2){border-right:0;margin-right:0}.go a:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:960px){
+  .hd{flex-wrap:wrap;gap:0;padding-top:10px}
+  .hd nav{order:3;width:100%;overflow-x:auto;margin:0 -8px;scrollbar-width:none}
+  .js .menu{display:inline-flex;align-items:center;gap:10px;order:2;margin-left:auto;min-height:44px;padding:0 14px;background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #bdb5b5;font-size:16px}
+  .js .menu:hover{background:var(--soft)}
+  .bars,.bars::before,.bars::after{display:block;width:18px;height:2px;background:var(--red);position:relative}
+  .bars::before,.bars::after{content:"";position:absolute;left:0}.bars::before{top:-6px}.bars::after{top:6px}
+  .js header.open .bars{background:transparent}.js header.open .bars::before{top:0;transform:rotate(45deg)}.js header.open .bars::after{top:0;transform:rotate(-45deg)}
+  .js .hd nav{display:none;flex-direction:column;margin:8px 0 12px;overflow:visible;border-top:1px solid var(--line)}
+  .js header.open .hd nav{display:flex}
+  .js .hd nav a{padding:13px 4px;font-size:17px;border-bottom:1px solid var(--line);box-shadow:none}
+  .js .hd nav a[aria-current]{box-shadow:inset 4px 0 0 var(--red);padding-left:14px}
+  .js .lang{order:2;margin-left:8px}
+  .hero h1{font-size:30px}
+  .hero p{font-size:17px}
+  .hero .txt{gap:16px}
+  .ft ul{gap:0}.ft ul a{display:block;padding:11px 0}
+  .news a{display:block;padding:10px 0;min-height:44px}
+  .sec-h a{display:inline-block;padding:10px 0}
+  .founders a,.prose>a,.side>div>a{display:inline-block;padding:10px 0}
+  .nlist h2 a{display:inline-block;padding:10px 0}
+  .lang{margin-left:auto}
+  .hero,.ph .wrap{grid-template-columns:1fr}
+  .hero .txt{padding:40px max(4vw,16px)}
+  .hero figure{min-height:0;aspect-ratio:1040/530}
+  .hero figcaption{left:8px;right:8px;bottom:8px;font-size:13px;line-height:1.35}
+  .hero.sub figure{min-height:0}
+  .ph .art{display:none}
+  .two,.side{grid-template-columns:1fr}
+  .subnav{position:static;grid-auto-flow:column;overflow-x:auto;border:0;border-bottom:1px solid var(--line)}
+  .subnav a{flex:none;white-space:nowrap;padding:10px 12px;border:0;margin:0}
+  .news{grid-template-columns:1fr;gap:24px}
+  .ft{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .facts .wrap,.go{grid-template-columns:1fr}
+  .fact{border-right:0;border-bottom:1px solid var(--line);margin:0;padding:22px 0}
+  .fact:last-child{border:0}
+  .go a{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:22px 0}
+  .go a:nth-child(n+3){border-top:0}
+  .label .in{padding:22px 20px}
+  .label dl,.kv{grid-template-columns:1fr;gap:0}.label dd{margin-bottom:8px}.kv dt{border:0;padding-bottom:0}
+  .nlist li{grid-template-columns:1fr;gap:4px}
+  .ft{grid-template-columns:1fr 1fr;gap:28px 20px;padding-block:40px 28px}.ft>div:first-child{grid-column:1/-1}
+}
