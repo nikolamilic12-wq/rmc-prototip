@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 240 84" width="240" height="84" role="img" aria-labelledby="t">
+  <title id="t">RMC – Ruđer Medikol Ciklotron d.o.o.</title>
+  <!-- Redrawn from the 120x65 PNG (assets/current-site/RMC.png), 2026-12-05. Prototype only: confirm against the original artwork. -->
+  <g transform="rotate(-10 120 30)" fill="none" stroke="#8a8c8e" stroke-width="1.6">
+    <path d="M4,30 A116,21 0 0 1 236,30"/>
+  </g>
+  <g id="letters" fill="#b5162a" stroke-linejoin="round">
+    <g stroke="#9a9c9e" stroke-width="4.5">
+      <path d="M10,10 H58 C70,10 75,17 75,23.5 C75,30 71,34 65,35.5 L74,46 H50 L43,36.5 H34 V46 H10 Z M34,18.5 H51 C54.5,18.5 56,20.5 56,23 C56,25.5 54.5,27.5 51,27.5 H34 Z" fill-rule="evenodd"/>
+      <path d="M77,10 H100 L118,32 L136,10 H159 V46 H138 V27 L123,44 H113 L98,27 V46 H77 Z"/>
+      <path d="M229,22 H210 C207,19.5 203,18 198,18 C191,18 186,22 186,28 C186,34 191,38 198,38 C203,38 207,36.5 210,34 H229 C226,42 215,47 198,47 C178,47 163,39 163,28 C163,17 178,9 198,9 C215,9 226,14 229,22 Z"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="2">
+      <path d="M10,10 H58 C70,10 75,17 75,23.5 C75,30 71,34 65,35.5 L74,46 H50 L43,36.5 H34 V46 H10 Z M34,18.5 H51 C54.5,18.5 56,20.5 56,23 C56,25.5 54.5,27.5 51,27.5 H34 Z" fill-rule="evenodd"/>
+      <path d="M77,10 H100 L118,32 L136,10 H159 V46 H138 V27 L123,44 H113 L98,27 V46 H77 Z"/>
+      <path d="M229,22 H210 C207,19.5 203,18 198,18 C191,18 186,22 186,28 C186,34 191,38 198,38 C203,38 207,36.5 210,34 H229 C226,42 215,47 198,47 C178,47 163,39 163,28 C163,17 178,9 198,9 C215,9 226,14 229,22 Z"/>
+    </g>
+  </g>
+  <g transform="rotate(-10 120 30)" fill="none">
+    <path d="M236,30 A116,21 0 0 1 4,30" stroke="#ffffff" stroke-width="4"/>
+    <path d="M236,30 A116,21 0 0 1 4,30" stroke="#8a8c8e" stroke-width="1.6"/>
+    <circle cx="178" cy="11.8" r="3.6" fill="#8a8c8e" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="62" cy="48.2" r="3.6" fill="#8a8c8e" stroke="#fff" stroke-width="1.2"/>
+  </g>
+  <text x="10" y="74" fill="#6d6e71" font-family="'Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="400" textLength="219" lengthAdjust="spacingAndGlyphs">Ruđer Medikol Ciklotron d.o.o.</text>
+</svg>

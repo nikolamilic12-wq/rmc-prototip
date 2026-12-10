@@ -1,0 +1,88 @@
+*{box-sizing:border-box}
+:root{--red:#b5162a;--blue:#18719a;--ink:#16202a;--mut:#56616b;--line:#d9dee2;--bg2:#f2f4f5;--sans:"Instrument Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 var(--sans);color:var(--ink);background:#fff}
+a{color:var(--blue);text-underline-offset:3px}
+a[aria-disabled]{cursor:default}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,48px)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+h1,h2{font-weight:600;font-stretch:90%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,2.4vw,32px);margin-bottom:16px}
+.proto{margin:0;background:var(--bg2);color:var(--mut);font:13px var(--mono);text-align:center;padding:6px 12px}
+.hd{border-top:4px solid var(--red);border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:3}
+.hd .wrap{display:flex;align-items:center;gap:28px;min-height:80px}
+.logo img{display:block;width:140px;height:auto}
+.hd nav{display:flex;gap:4px;margin-left:auto;font-size:15px}
+.hd nav a{color:var(--ink);text-decoration:none;padding:8px 10px}
+.hd nav a[aria-current]{background:var(--ink);color:#fff}
+.hd nav a[aria-disabled]{color:var(--mut)}
+.lang{display:flex;gap:2px;font:14px var(--mono)}.lang a{padding:12px 6px}.lang a{color:var(--mut)}.lang a[aria-current]{color:var(--ink)}
+.mt{position:absolute;opacity:0;width:1px;height:1px}
+.menu{display:none}
+.pat{position:absolute;inset:0;width:100%;height:100%;color:var(--red);opacity:.28;pointer-events:none}
+/* početna */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{position:relative;padding-block:clamp(56px,9vw,128px)}
+.hero h1{font-size:clamp(40px,5.8vw,84px);max-width:15ch}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:34em;margin:22px 0 0;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.data{background:var(--ink);color:#fff}
+.data dl{display:grid;grid-template-columns:repeat(4,1fr);margin-block:0}
+.data div{padding:22px 20px 22px 0;border-right:1px solid #ffffff2e;margin-right:20px}
+.data div:last-child{border:0;margin:0}
+.data dt{font:13px var(--mono);color:#aebbc6}.data dd{margin:4px 0 0;font-size:18px;font-weight:600}
+.rows{padding-block:clamp(48px,6vw,88px)}
+.rows a{display:grid;grid-template-columns:5fr 7fr;gap:24px;padding:22px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;align-items:baseline}
+.rows a:last-child{border-bottom:1px solid var(--line)}
+.rows b{font-size:clamp(22px,2.2vw,28px);font-weight:600;font-stretch:90%}
+.rows span{color:var(--mut)}
+.rows a[href]:hover b{color:var(--red)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,5vw,72px);padding-bottom:clamp(48px,6vw,88px);align-items:start}
+.rxbox{background:var(--bg2);padding:clamp(24px,3vw,36px);border-top:4px solid var(--red)}
+.rxbox h2{margin:4px 0 8px}.rxbox p{margin:0 0 10px}
+.rx{font:13px var(--mono);color:var(--red)}
+.news ul{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.news time{font:14px var(--mono);color:var(--mut)}.news li a{color:var(--ink);font-weight:600}
+.note{font-size:14px;color:var(--mut)}
+/* unutarnja stranica */
+.ph{position:relative;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--line)}
+.ph .pat{opacity:.22}
+.ph .wrap{position:relative;padding-block:clamp(28px,3.5vw,44px)}
+.crumb{font:13px var(--mono);color:var(--mut);margin:0 0 10px}
+.ph h1{font-size:clamp(36px,4.2vw,56px)}
+.ph .lead{margin-top:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);padding-top:clamp(40px,5vw,64px);align-items:start}
+.two p{margin:0 0 14px}
+section.wrap>h2{padding-top:clamp(40px,5vw,64px)}
+.spec{margin:0;border-top:1px solid var(--ink)}
+.spec div{display:grid;grid-template-columns:10em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.spec dt{font:13px/1.9 var(--mono);color:var(--mut)}.spec dd{margin:0}
+.osn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.osn li{border:1px solid var(--line);padding:20px;font-weight:600;font-size:19px;display:flex;flex-direction:column;gap:4px}
+.osn span{font:13px var(--mono);color:var(--mut);font-weight:400}
+.ft{background:var(--bg2);border-top:1px solid var(--line);margin-top:clamp(48px,6vw,88px);font-size:15px}
+.ft .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-block:36px 24px}
+.ft p{margin:0;line-height:1.9}
+.ft .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:16px 28px;color:var(--mut);font:13px var(--mono);border-top:1px solid var(--line)}
+@media(max-width:960px){
+  .hd .wrap{flex-wrap:wrap;gap:12px 16px;min-height:68px}
+  .menu{display:inline-flex;align-items:center;gap:8px;margin-left:auto;min-height:44px;padding:0 14px;border:1px solid var(--ink);cursor:pointer;font-size:15px}
+  .bars,.bars::before,.bars::after{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+  .bars::before,.bars::after{content:"";position:absolute}.bars::before{top:-6px}.bars::after{top:6px}
+  .hd nav{display:none;order:9;width:100%;flex-direction:column;gap:0;margin:0 0 8px}
+  .hd nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .hd nav a[aria-current]{background:none;color:var(--red)}
+  .mt:checked~nav{display:flex}
+  .mt:focus-visible+.menu{outline:2px solid var(--blue)}
+  .data dl{grid-template-columns:1fr 1fr}
+  .data div{border-right:0;margin-right:0;border-bottom:1px solid #ffffff2e}
+  .rows a,.split,.two{grid-template-columns:1fr}
+  .rows a{gap:4px}
+  .osn{grid-template-columns:1fr}
+  .ft .cols{grid-template-columns:1fr}
+}
+@media(max-width:600px){.logo img{width:118px}.news li{grid-template-columns:1fr;gap:2px}.spec div{grid-template-columns:8em 1fr}.pat{opacity:.16}}
